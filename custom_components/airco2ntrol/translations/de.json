@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AirCO2ntrol",
+        "description": "Stelle eine Verbindung mit einem CO2-Sensor von AirCO2ntrol her. Vergewissere dich, dass das Gerät angeschlossen ist.",
+        "data": {
+          "device_path": "Gerätepfad (optional)"
+        },
+        "data_description": {
+          "device_path": "Für die automatische Erkennung leer lassen oder einen eigenen Pfad wie /dev/airco2ntrol eingeben"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Das AirCO2ntrol-Gerät wurde nicht gefunden. Ist es angeschlossen?",
+      "device_not_found": "Der Gerätepfad existiert nicht oder verweist auf ein ungültiges Gerät."
+    },
+    "abort": {
+      "already_configured": "Dieses Gerät ist bereits eingerichtet."
+    }
+  }
+}
