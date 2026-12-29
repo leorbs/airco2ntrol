@@ -10,7 +10,7 @@ import os
 import datetime
 
 from homeassistant.components.sensor import SensorDeviceClass, SensorEntity, SensorStateClass
-from homeassistant.const import UnitOfTemperature, CONCENTRATION_PARTS_PER_MILLION, PERCENTAGE
+from homeassistant.const import UnitOfRatio, UnitOfTemperature, PERCENTAGE
 from homeassistant.exceptions import ConfigEntryNotReady
 from homeassistant.helpers.entity import DeviceInfo
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, CoordinatorEntity
@@ -277,7 +277,7 @@ class AirCO2ntrolCarbonDioxideSensor(AirCO2ntrolSensor):
             coordinator,
             name="Carbon Dioxide",
             sensor_type="co2",
-            unit=CONCENTRATION_PARTS_PER_MILLION,
+            unit=UnitOfRatio.PARTS_PER_MILLION,
             icon="mdi:molecule-co2",
             device_class=SensorDeviceClass.CO2,
             unique_id=unique_id,
